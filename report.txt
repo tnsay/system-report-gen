@@ -1,0 +1,5 @@
+
+===== System Report Tool =====
+Platform: linux
+Architecture: x64
+Total Memory: 15.30 GB
